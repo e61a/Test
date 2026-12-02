@@ -1,5 +1,20 @@
-public class main {
+import java.math.*;
+
+public class Main {
     public static void main(String[] args) {
-        int sigma = 1;
+        int og = 50;
+        int summe = 0;
+        for(int i = 0; i < og; ++i)
+        {
+            summe += 1;
+        }
+        System.out.println("Die Summe ist "+summe);
+
+        BigInteger mult = new BigInteger("1");
+        for(int i = 11; i < og;++i)
+        {
+            mult = mult.multiply(new BigInteger(String.valueOf(i)));
+        }
+        System.out.println("Die Multiplikation ist "+mult);
     }
 }
